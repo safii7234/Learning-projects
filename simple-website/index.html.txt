@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Project</title>
+</head>
+<body>
+  <h1>Hello, I am Muhammad Safiullah</h1>
+  <p>BS IT Graduate learning web development and IT skills.</p>
+</body>
+</html>
